@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "version": 1,
   "sinceVersion": 0,
-  "generatedAt": "2026-11-14T16:56:56.854Z",
+  "generatedAt": "2026-11-28T17:55:33.676Z",
   "dataset": "sample",
   "licenseClasses": [
     {
@@ -38,10 +38,9 @@
             "count": 1
           },
           {
-            "label": "Kỹ thuật lái xe hoặc cấu tạo sửa chữa",
+            "label": "Kỹ thuật lái xe",
             "categoryCodes": [
-              "DRIVING",
-              "MECHANICS"
+              "DRIVING"
             ],
             "critical": false,
             "count": 1
@@ -99,10 +98,9 @@
             "count": 1
           },
           {
-            "label": "Kỹ thuật lái xe hoặc cấu tạo sửa chữa",
+            "label": "Kỹ thuật lái xe",
             "categoryCodes": [
-              "DRIVING",
-              "MECHANICS"
+              "DRIVING"
             ],
             "critical": false,
             "count": 1
@@ -199,13 +197,13 @@
   "categories": [
     {
       "code": "RULES",
-      "name": "Khái niệm và quy tắc giao thông đường bộ",
+      "name": "Quy định chung và quy tắc giao thông đường bộ",
       "order": 1,
       "version": 1
     },
     {
       "code": "CULTURE",
-      "name": "Văn hóa giao thông, đạo đức người lái xe",
+      "name": "Văn hóa giao thông, đạo đức người lái xe, kỹ năng phòng cháy, chữa cháy và cứu hộ, cứu nạn",
       "order": 2,
       "version": 1
     },
@@ -229,7 +227,7 @@
     },
     {
       "code": "SITUATION",
-      "name": "Sa hình và kỹ năng xử lý tình huống",
+      "name": "Giải thế sa hình và kỹ năng xử lý tình huống giao thông",
       "order": 6,
       "version": 1
     }

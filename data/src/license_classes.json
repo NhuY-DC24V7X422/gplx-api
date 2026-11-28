@@ -12,7 +12,7 @@
         { "label": "Quy định chung, quy tắc giao thông", "categoryCodes": ["RULES"], "critical": false, "count": 8 },
         { "label": "Tình huống mất an toàn giao thông nghiêm trọng", "categoryCodes": [], "critical": true, "count": 1 },
         { "label": "Văn hóa giao thông, đạo đức người lái xe", "categoryCodes": ["CULTURE"], "critical": false, "count": 1 },
-        { "label": "Kỹ thuật lái xe hoặc cấu tạo sửa chữa", "categoryCodes": ["DRIVING", "MECHANICS"], "critical": false, "count": 1 },
+        { "label": "Kỹ thuật lái xe", "categoryCodes": ["DRIVING"], "critical": false, "count": 1 },
         { "label": "Báo hiệu đường bộ", "categoryCodes": ["SIGNS"], "critical": false, "count": 8 },
         { "label": "Sa hình, kỹ năng xử lý tình huống", "categoryCodes": ["SITUATION"], "critical": false, "count": 6 }
       ]
@@ -31,7 +31,7 @@
         { "label": "Quy định chung, quy tắc giao thông", "categoryCodes": ["RULES"], "critical": false, "count": 8 },
         { "label": "Tình huống mất an toàn giao thông nghiêm trọng", "categoryCodes": [], "critical": true, "count": 1 },
         { "label": "Văn hóa giao thông, đạo đức người lái xe", "categoryCodes": ["CULTURE"], "critical": false, "count": 1 },
-        { "label": "Kỹ thuật lái xe hoặc cấu tạo sửa chữa", "categoryCodes": ["DRIVING", "MECHANICS"], "critical": false, "count": 1 },
+        { "label": "Kỹ thuật lái xe", "categoryCodes": ["DRIVING"], "critical": false, "count": 1 },
         { "label": "Báo hiệu đường bộ", "categoryCodes": ["SIGNS"], "critical": false, "count": 8 },
         { "label": "Sa hình, kỹ năng xử lý tình huống", "categoryCodes": ["SITUATION"], "critical": false, "count": 6 }
       ]

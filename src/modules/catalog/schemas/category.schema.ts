@@ -1,6 +1,6 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 
-// Chủ đề câu hỏi (vd: RULES = Khái niệm và quy tắc giao thông)
+// Chủ đề câu hỏi (vd: RULES = Quy định chung và quy tắc giao thông)
 @Schema()
 export class Category {
   @Prop({ required: true, unique: true }) code: string;
